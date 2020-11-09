@@ -1,2 +1,4 @@
-Deutsch
-English
+- [[Deutsch]]
+ - [[Installation#SeetupDE]]
+[[English]]
+ - [[Installationn#SeetupEN]]
