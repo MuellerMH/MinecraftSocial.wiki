@@ -1,4 +1,4 @@
 - [[Deutsch]]
- - [[Installation#de/setup]]
-[[English]]
- - [[Installationn#en/setup]]
+ - [[Installation#DE-Setup]]
+- [[English]]
+ - [[Installationn#EN-Setup]]
