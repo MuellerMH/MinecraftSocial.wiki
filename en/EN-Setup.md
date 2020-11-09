@@ -11,7 +11,7 @@ Create a subortner MinecraftSocial in the folder plugin. Create here a new file 
 
 The file must contain the following database information:
 
-``yaml
+```yaml
 mysql:
   address: 192.178.178.20
   port: 3306
