@@ -14,7 +14,7 @@
   - [[EN-Admin]]
   - [[EN-Chat]]
   - [[EN-NewPlayer]]
-  - [[EN-CitySytem]]
+  - [[EN-CitySystem]]
   - [[EN-Economy]]
   - [[EN-Folk]]
   - [[EN-Nationen]]

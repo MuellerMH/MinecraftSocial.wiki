@@ -1,37 +1,37 @@
-Das Chat System in MC Social ist in verschiedene Räume getrennt.
+The chat system in MC Social is divided into different rooms.
 
 ### Support
-Kurzbefehl zum Channel wechsel `/s`
+Shortcut to channel change `/s`
 
-  In diesem Channel können Spieler beitreten wenn siee Hilfe benötigen.
-  Admins, Moderatoren und Supporter treten diesem Channel automatisch bei
+  In this channel players can join if they need help.
+  Admins, moderators and supporters join this channel automatically
 
 ### Admin
-Kurzbefehl zum Channel wechsel `/a`
+Short command to switch to channel `/a`
 
-  Dieser Channel ist den Spielern mit Admin Rechten vorbehalten
+  This channel is reserved for players with admin rights
 
 ### Global
-Kurzbefehl zum Channel wechsel `/g`
+Short command to switch to channel `/g`
 
-  Dieser Channel ist der Globale Server weite Channel. Jeder betritt diesen automatisch.
+  This channel is the global server wide channel. Everyone enters it automatically.
 
 ### Handel
-Kurzbefehl zum Channel wechsel `/h`
+Short command to change channel `/h`
 
-  In diesen Channel kann man beitreten um mit anderen Spielern zu Handeln
+  You can join this channel to trade with other players
 
-### Lokal
-Kurzbefehl zum Channel wechsel `/l`
+### Local
+Short command to switch to channel `/l`
 
-  Dieser Channel ist auf eine Anzahl von Blöcken begrenzt und dient zum Beispiel der Lokalen Unterhaltung innerhalb einer Stadt
+  This channel is limited to a number of blocks and is used, for example, for local entertainment within a city
 
-Man kann die Channels mit den kurzbefehlen beitreten.
+You can join the channels with the shortcuts.
 
-Alternative gibt es noch die InGame Befehle zum Beitreten und verlassen der Channel.
+Alternatively you can use the InGame commands to join and leave the channel.
 
-Zum Betreten des Handelschannels
+To enter the trade channel
 `/join Handel`
 
-Zum Verlassen des Handelschannels
+To leave the trading channel
 `/leave Handel`
